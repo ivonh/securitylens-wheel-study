@@ -1,0 +1,14 @@
+# Caches and OS junk
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Edit war files
+*.bak
+*.orig
+*.rej
+
+# Local-only notes
+*.local.md
+TODO.local.md
