@@ -1,5 +1,7 @@
 # SecurityLens Hero Wheel — Capture & Analysis
 
+# CHEWBACCA TO MIGRATE THIS TO HIS WORK BENCH PLEASE
+
 > Snapshot of https://securitylens.net (a Vietnamese cybersecurity consultancy) captured **2026-07-19** for the rotating-circles hero widget study, plus the full read of how the CSS animates.
 
 **This is a research repo, not a clone with intent to publish.** The point is to study the hero wheel and document exactly how the rotating circles work, so the technique can be reused or summarised.
@@ -21,6 +23,7 @@ slens-mirror/
     └── screenshots/
         ├── seal-spinning.png           ← element-only screenshot of .sl-hero-seal at one moment in the spin (420×420)
         └── hero-context.png            ← full hero section context (1440×900 viewport)
+
 ```
 
 ## TL;DR — how the rotating circles work
